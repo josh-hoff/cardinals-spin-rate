@@ -1,155 +1,155 @@
-[2026-12-06 21:11:36] Installing package: cronR 
-[2026-12-06 21:11:41] ========== Pipeline started ========== 
-[2026-12-06 21:11:41] Attempting API pull from Baseball Savant... 
-[2026-12-06 21:11:41] Starting data pull from Baseball Savant... 
-[2026-12-06 21:11:41] Fetching current Cardinals pitching roster from MLB API... 
-[2026-12-06 21:11:42] Found 23 pitchers on active roster 
-[2026-12-06 21:11:42] Total pitcher IDs to pull: 30 
-[2026-12-06 21:11:42]   Pulling pitcher ID: 669467 
-[2026-12-06 21:11:49]     → 2642 pitches 
-[2026-12-06 21:11:52]   Pulling pitcher ID: 802408 
-[2026-12-06 21:11:53]     → 302 pitches 
-[2026-12-06 21:11:56]   Pulling pitcher ID: 685464 
-[2026-12-06 21:11:58]     → 245 pitches 
-[2026-12-06 21:12:01]   Pulling pitcher ID: 687309 
-[2026-12-06 21:12:02]     → 255 pitches 
-[2026-12-06 21:12:05]   Pulling pitcher ID: 700842 
-[2026-12-06 21:12:07]     → 210 pitches 
-[2026-12-06 21:12:10]   Pulling pitcher ID: 666277 
-[2026-12-06 21:12:13]     → 1171 pitches 
-[2026-12-06 21:12:16]   Pulling pitcher ID: 700669 
-[2026-12-06 21:12:20]     → 1233 pitches 
-[2026-12-06 21:12:23]   Pulling pitcher ID: 656288 
-[2026-12-06 21:12:28]     → 1545 pitches 
-[2026-12-06 21:12:31]   Pulling pitcher ID: 684516 
-[2026-12-06 21:12:32]     → 59 pitches 
-[2026-12-06 21:12:35]   Pulling pitcher ID: 690928 
-[2026-12-06 21:12:37]     → 932 pitches 
-[2026-12-06 21:12:40]   Pulling pitcher ID: 813838 
-[2026-12-06 21:12:44]   Pulling pitcher ID: 677865 
-[2026-12-06 21:12:48]     → 1325 pitches 
-[2026-12-06 21:12:51]   Pulling pitcher ID: 681517 
-[2026-12-06 21:12:57]     → 2328 pitches 
-[2026-12-06 21:13:00]   Pulling pitcher ID: 703725 
-[2026-12-06 21:13:02]     → 599 pitches 
-[2026-12-06 21:13:05]   Pulling pitcher ID: 694335 
-[2026-12-06 21:13:08]     → 788 pitches 
-[2026-12-06 21:13:11]   Pulling pitcher ID: 669461 
-[2026-12-06 21:13:18]     → 2613 pitches 
-[2026-12-06 21:13:21]   Pulling pitcher ID: 700241 
-[2026-12-06 21:13:27]     → 2774 pitches 
-[2026-12-06 21:13:30]   Pulling pitcher ID: 664126 
-[2026-12-06 21:13:33]     → 768 pitches 
-[2026-12-06 21:13:36]   Pulling pitcher ID: 687273 
-[2026-12-06 21:13:39]     → 867 pitches 
-[2026-12-06 21:13:42]   Pulling pitcher ID: 690916 
-[2026-12-06 21:13:46]   Pulling pitcher ID: 676617 
-[2026-12-06 21:13:49]     → 1075 pitches 
-[2026-12-06 21:13:52]   Pulling pitcher ID: 681676 
-[2026-12-06 21:13:54]     → 387 pitches 
-[2026-12-06 21:13:57]   Pulling pitcher ID: 694358 
-[2026-12-06 21:14:02]   Pulling pitcher ID: 669160 
-[2026-12-06 21:14:08]     → 2561 pitches 
-[2026-12-06 21:14:11]   Pulling pitcher ID: 592773 
-[2026-12-06 21:14:14]     → 1081 pitches 
-[2026-12-06 21:14:17]   Pulling pitcher ID: 668941 
-[2026-12-06 21:14:21]     → 1049 pitches 
-[2026-12-06 21:14:24]   Pulling pitcher ID: 688297 
-[2026-12-06 21:14:26]     → 697 pitches 
-[2026-12-06 21:14:29]   Pulling pitcher ID: 690155 
-[2026-12-06 21:14:30]     → 120 pitches 
-[2026-12-06 21:14:33]   Pulling pitcher ID: 694363 
-[2026-12-06 21:14:35]     → 172 pitches 
-[2026-12-06 21:14:38]   Pulling pitcher ID: 691008 
-[2026-12-06 21:14:39]     → 163 pitches 
-[2026-12-06 21:14:43] Raw data saved: /home/runner/work/cardinals-spin-rate/cardinals-spin-rate/cardinals_data/cardinals_raw_20261206_211442.csv ( 27961 rows ) 
-[2026-12-06 21:14:43] Scrubbing data... 
-[2026-12-06 21:14:43]   Dropped deprecated columns: 5 
-[2026-12-06 21:14:43]   Deduplication removed: 0 rows 
-[2026-12-06 21:14:43]   Auto-balls removed: 68 rows 
-[2026-12-06 21:14:43]   Pitch outs removed: 5 rows 
-[2026-12-06 21:14:43]   Missing core fields removed: 14 rows 
-[2026-12-06 21:14:43]   Spin outliers removed: 1 rows 
-[2026-12-06 21:14:43]   Pitchers in clean data: 27 
-[2026-12-06 21:14:45]   Clean data saved: 27873 pitches → /home/runner/work/cardinals-spin-rate/cardinals-spin-rate/cardinals_data/cardinals_clean_LATEST.csv 
-[2026-12-06 21:14:45] API pull successful. 
-[2026-12-06 21:14:45] Fetching roster status for all pitcher tiers... 
-[2026-12-06 21:14:46] Roster tiers — Active: 23 | IL/Leave: 0 | 40-Man: 0 
-[2026-12-06 21:14:58] ========== Pipeline complete ========== 
-[2026-12-06 21:14:58] ========== Pipeline started ========== 
-[2026-12-06 21:14:58] Attempting API pull from Baseball Savant... 
-[2026-12-06 21:14:58] Starting data pull from Baseball Savant... 
-[2026-12-06 21:14:58] Fetching current Cardinals pitching roster from MLB API... 
-[2026-12-06 21:14:58] Found 23 pitchers on active roster 
-[2026-12-06 21:14:58] Total pitcher IDs to pull: 30 
-[2026-12-06 21:14:58]   Pulling pitcher ID: 669467 
-[2026-12-06 21:14:59]     → 2642 pitches 
-[2026-12-06 21:15:02]   Pulling pitcher ID: 802408 
-[2026-12-06 21:15:02]     → 302 pitches 
-[2026-12-06 21:15:05]   Pulling pitcher ID: 685464 
-[2026-12-06 21:15:05]     → 245 pitches 
-[2026-12-06 21:15:08]   Pulling pitcher ID: 687309 
-[2026-12-06 21:15:08]     → 255 pitches 
-[2026-12-06 21:15:11]   Pulling pitcher ID: 700842 
-[2026-12-06 21:15:11]     → 210 pitches 
-[2026-12-06 21:15:14]   Pulling pitcher ID: 666277 
-[2026-12-06 21:15:14]     → 1171 pitches 
-[2026-12-06 21:15:17]   Pulling pitcher ID: 700669 
-[2026-12-06 21:15:17]     → 1233 pitches 
-[2026-12-06 21:15:20]   Pulling pitcher ID: 656288 
-[2026-12-06 21:15:21]     → 1545 pitches 
-[2026-12-06 21:15:24]   Pulling pitcher ID: 684516 
-[2026-12-06 21:15:24]     → 59 pitches 
-[2026-12-06 21:15:27]   Pulling pitcher ID: 690928 
-[2026-12-06 21:15:27]     → 932 pitches 
-[2026-12-06 21:15:30]   Pulling pitcher ID: 813838 
-[2026-12-06 21:15:33]   Pulling pitcher ID: 677865 
-[2026-12-06 21:15:33]     → 1325 pitches 
-[2026-12-06 21:15:36]   Pulling pitcher ID: 681517 
-[2026-12-06 21:15:36]     → 2328 pitches 
-[2026-12-06 21:15:39]   Pulling pitcher ID: 703725 
-[2026-12-06 21:15:39]     → 599 pitches 
-[2026-12-06 21:15:42]   Pulling pitcher ID: 694335 
-[2026-12-06 21:15:42]     → 788 pitches 
-[2026-12-06 21:15:46]   Pulling pitcher ID: 669461 
-[2026-12-06 21:15:46]     → 2613 pitches 
-[2026-12-06 21:15:49]   Pulling pitcher ID: 700241 
-[2026-12-06 21:15:49]     → 2774 pitches 
-[2026-12-06 21:15:52]   Pulling pitcher ID: 664126 
-[2026-12-06 21:15:52]     → 768 pitches 
-[2026-12-06 21:15:55]   Pulling pitcher ID: 687273 
-[2026-12-06 21:15:56]     → 867 pitches 
-[2026-12-06 21:15:59]   Pulling pitcher ID: 690916 
-[2026-12-06 21:16:02]   Pulling pitcher ID: 676617 
-[2026-12-06 21:16:02]     → 1075 pitches 
-[2026-12-06 21:16:05]   Pulling pitcher ID: 681676 
-[2026-12-06 21:16:05]     → 387 pitches 
-[2026-12-06 21:16:08]   Pulling pitcher ID: 694358 
-[2026-12-06 21:16:11]   Pulling pitcher ID: 669160 
-[2026-12-06 21:16:11]     → 2561 pitches 
-[2026-12-06 21:16:14]   Pulling pitcher ID: 592773 
-[2026-12-06 21:16:14]     → 1081 pitches 
-[2026-12-06 21:16:17]   Pulling pitcher ID: 668941 
-[2026-12-06 21:16:17]     → 1049 pitches 
-[2026-12-06 21:16:20]   Pulling pitcher ID: 688297 
-[2026-12-06 21:16:20]     → 697 pitches 
-[2026-12-06 21:16:23]   Pulling pitcher ID: 690155 
-[2026-12-06 21:16:23]     → 120 pitches 
-[2026-12-06 21:16:26]   Pulling pitcher ID: 694363 
-[2026-12-06 21:16:27]     → 172 pitches 
-[2026-12-06 21:16:30]   Pulling pitcher ID: 691008 
-[2026-12-06 21:16:30]     → 163 pitches 
-[2026-12-06 21:16:33] Raw data saved: /home/runner/work/cardinals-spin-rate/cardinals-spin-rate/cardinals_data/cardinals_raw_20261206_211633.csv ( 27961 rows ) 
-[2026-12-06 21:16:33] Scrubbing data... 
-[2026-12-06 21:16:33]   Dropped deprecated columns: 5 
-[2026-12-06 21:16:33]   Deduplication removed: 0 rows 
-[2026-12-06 21:16:33]   Auto-balls removed: 68 rows 
-[2026-12-06 21:16:33]   Pitch outs removed: 5 rows 
-[2026-12-06 21:16:33]   Missing core fields removed: 14 rows 
-[2026-12-06 21:16:33]   Spin outliers removed: 1 rows 
-[2026-12-06 21:16:33]   Pitchers in clean data: 27 
-[2026-12-06 21:16:35]   Clean data saved: 27873 pitches → /home/runner/work/cardinals-spin-rate/cardinals-spin-rate/cardinals_data/cardinals_clean_LATEST.csv 
-[2026-12-06 21:16:35] API pull successful. 
-[2026-12-06 21:16:35] Fetching roster status for all pitcher tiers... 
-[2026-12-06 21:16:36] Roster tiers — Active: 23 | IL/Leave: 0 | 40-Man: 0 
-[2026-12-06 21:16:48] ========== Pipeline complete ========== 
+[2026-12-08 02:54:56] Installing package: cronR 
+[2026-12-08 02:55:02] ========== Pipeline started ========== 
+[2026-12-08 02:55:02] Attempting API pull from Baseball Savant... 
+[2026-12-08 02:55:02] Starting data pull from Baseball Savant... 
+[2026-12-08 02:55:02] Fetching current Cardinals pitching roster from MLB API... 
+[2026-12-08 02:55:03] Found 23 pitchers on active roster 
+[2026-12-08 02:55:03] Total pitcher IDs to pull: 30 
+[2026-12-08 02:55:03]   Pulling pitcher ID: 669467 
+[2026-12-08 02:55:09]     → 2642 pitches 
+[2026-12-08 02:55:12]   Pulling pitcher ID: 802408 
+[2026-12-08 02:55:14]     → 302 pitches 
+[2026-12-08 02:55:17]   Pulling pitcher ID: 685464 
+[2026-12-08 02:55:18]     → 245 pitches 
+[2026-12-08 02:55:21]   Pulling pitcher ID: 687309 
+[2026-12-08 02:55:23]     → 255 pitches 
+[2026-12-08 02:55:26]   Pulling pitcher ID: 700842 
+[2026-12-08 02:55:27]     → 210 pitches 
+[2026-12-08 02:55:30]   Pulling pitcher ID: 666277 
+[2026-12-08 02:55:33]     → 1171 pitches 
+[2026-12-08 02:55:36]   Pulling pitcher ID: 700669 
+[2026-12-08 02:55:40]     → 1233 pitches 
+[2026-12-08 02:55:43]   Pulling pitcher ID: 656288 
+[2026-12-08 02:55:47]     → 1545 pitches 
+[2026-12-08 02:55:50]   Pulling pitcher ID: 684516 
+[2026-12-08 02:55:51]     → 59 pitches 
+[2026-12-08 02:55:54]   Pulling pitcher ID: 690928 
+[2026-12-08 02:55:58]     → 932 pitches 
+[2026-12-08 02:56:01]   Pulling pitcher ID: 813838 
+[2026-12-08 02:56:05]   Pulling pitcher ID: 677865 
+[2026-12-08 02:56:09]     → 1325 pitches 
+[2026-12-08 02:56:12]   Pulling pitcher ID: 681517 
+[2026-12-08 02:56:18]     → 2328 pitches 
+[2026-12-08 02:56:21]   Pulling pitcher ID: 703725 
+[2026-12-08 02:56:23]     → 599 pitches 
+[2026-12-08 02:56:26]   Pulling pitcher ID: 694335 
+[2026-12-08 02:56:29]     → 788 pitches 
+[2026-12-08 02:56:32]   Pulling pitcher ID: 669461 
+[2026-12-08 02:56:39]     → 2613 pitches 
+[2026-12-08 02:56:42]   Pulling pitcher ID: 700241 
+[2026-12-08 02:56:48]     → 2774 pitches 
+[2026-12-08 02:56:51]   Pulling pitcher ID: 664126 
+[2026-12-08 02:56:54]     → 768 pitches 
+[2026-12-08 02:56:57]   Pulling pitcher ID: 687273 
+[2026-12-08 02:57:00]     → 867 pitches 
+[2026-12-08 02:57:03]   Pulling pitcher ID: 690916 
+[2026-12-08 02:57:07]   Pulling pitcher ID: 676617 
+[2026-12-08 02:57:11]     → 1075 pitches 
+[2026-12-08 02:57:14]   Pulling pitcher ID: 681676 
+[2026-12-08 02:57:15]     → 387 pitches 
+[2026-12-08 02:57:18]   Pulling pitcher ID: 694358 
+[2026-12-08 02:57:22]   Pulling pitcher ID: 669160 
+[2026-12-08 02:57:29]     → 2561 pitches 
+[2026-12-08 02:57:32]   Pulling pitcher ID: 592773 
+[2026-12-08 02:57:36]     → 1081 pitches 
+[2026-12-08 02:57:39]   Pulling pitcher ID: 668941 
+[2026-12-08 02:57:43]     → 1049 pitches 
+[2026-12-08 02:57:46]   Pulling pitcher ID: 688297 
+[2026-12-08 02:57:48]     → 697 pitches 
+[2026-12-08 02:57:51]   Pulling pitcher ID: 690155 
+[2026-12-08 02:57:52]     → 120 pitches 
+[2026-12-08 02:57:55]   Pulling pitcher ID: 694363 
+[2026-12-08 02:57:57]     → 172 pitches 
+[2026-12-08 02:58:00]   Pulling pitcher ID: 691008 
+[2026-12-08 02:58:01]     → 163 pitches 
+[2026-12-08 02:58:05] Raw data saved: /home/runner/work/cardinals-spin-rate/cardinals-spin-rate/cardinals_data/cardinals_raw_20261208_025804.csv ( 27961 rows ) 
+[2026-12-08 02:58:05] Scrubbing data... 
+[2026-12-08 02:58:05]   Dropped deprecated columns: 5 
+[2026-12-08 02:58:05]   Deduplication removed: 0 rows 
+[2026-12-08 02:58:05]   Auto-balls removed: 68 rows 
+[2026-12-08 02:58:05]   Pitch outs removed: 5 rows 
+[2026-12-08 02:58:05]   Missing core fields removed: 14 rows 
+[2026-12-08 02:58:05]   Spin outliers removed: 1 rows 
+[2026-12-08 02:58:05]   Pitchers in clean data: 27 
+[2026-12-08 02:58:07]   Clean data saved: 27873 pitches → /home/runner/work/cardinals-spin-rate/cardinals-spin-rate/cardinals_data/cardinals_clean_LATEST.csv 
+[2026-12-08 02:58:07] API pull successful. 
+[2026-12-08 02:58:07] Fetching roster status for all pitcher tiers... 
+[2026-12-08 02:58:08] Roster tiers — Active: 23 | IL/Leave: 0 | 40-Man: 0 
+[2026-12-08 02:58:23] ========== Pipeline complete ========== 
+[2026-12-08 02:58:23] ========== Pipeline started ========== 
+[2026-12-08 02:58:23] Attempting API pull from Baseball Savant... 
+[2026-12-08 02:58:23] Starting data pull from Baseball Savant... 
+[2026-12-08 02:58:23] Fetching current Cardinals pitching roster from MLB API... 
+[2026-12-08 02:58:23] Found 23 pitchers on active roster 
+[2026-12-08 02:58:23] Total pitcher IDs to pull: 30 
+[2026-12-08 02:58:23]   Pulling pitcher ID: 669467 
+[2026-12-08 02:58:23]     → 2642 pitches 
+[2026-12-08 02:58:26]   Pulling pitcher ID: 802408 
+[2026-12-08 02:58:26]     → 302 pitches 
+[2026-12-08 02:58:29]   Pulling pitcher ID: 685464 
+[2026-12-08 02:58:29]     → 245 pitches 
+[2026-12-08 02:58:32]   Pulling pitcher ID: 687309 
+[2026-12-08 02:58:33]     → 255 pitches 
+[2026-12-08 02:58:36]   Pulling pitcher ID: 700842 
+[2026-12-08 02:58:36]     → 210 pitches 
+[2026-12-08 02:58:39]   Pulling pitcher ID: 666277 
+[2026-12-08 02:58:39]     → 1171 pitches 
+[2026-12-08 02:58:42]   Pulling pitcher ID: 700669 
+[2026-12-08 02:58:43]     → 1233 pitches 
+[2026-12-08 02:58:46]   Pulling pitcher ID: 656288 
+[2026-12-08 02:58:46]     → 1545 pitches 
+[2026-12-08 02:58:49]   Pulling pitcher ID: 684516 
+[2026-12-08 02:58:49]     → 59 pitches 
+[2026-12-08 02:58:52]   Pulling pitcher ID: 690928 
+[2026-12-08 02:58:52]     → 932 pitches 
+[2026-12-08 02:58:55]   Pulling pitcher ID: 813838 
+[2026-12-08 02:58:58]   Pulling pitcher ID: 677865 
+[2026-12-08 02:58:59]     → 1325 pitches 
+[2026-12-08 02:59:02]   Pulling pitcher ID: 681517 
+[2026-12-08 02:59:03]     → 2328 pitches 
+[2026-12-08 02:59:06]   Pulling pitcher ID: 703725 
+[2026-12-08 02:59:06]     → 599 pitches 
+[2026-12-08 02:59:09]   Pulling pitcher ID: 694335 
+[2026-12-08 02:59:09]     → 788 pitches 
+[2026-12-08 02:59:12]   Pulling pitcher ID: 669461 
+[2026-12-08 02:59:13]     → 2613 pitches 
+[2026-12-08 02:59:16]   Pulling pitcher ID: 700241 
+[2026-12-08 02:59:16]     → 2774 pitches 
+[2026-12-08 02:59:19]   Pulling pitcher ID: 664126 
+[2026-12-08 02:59:19]     → 768 pitches 
+[2026-12-08 02:59:22]   Pulling pitcher ID: 687273 
+[2026-12-08 02:59:23]     → 867 pitches 
+[2026-12-08 02:59:26]   Pulling pitcher ID: 690916 
+[2026-12-08 02:59:29]   Pulling pitcher ID: 676617 
+[2026-12-08 02:59:29]     → 1075 pitches 
+[2026-12-08 02:59:32]   Pulling pitcher ID: 681676 
+[2026-12-08 02:59:32]     → 387 pitches 
+[2026-12-08 02:59:35]   Pulling pitcher ID: 694358 
+[2026-12-08 02:59:38]   Pulling pitcher ID: 669160 
+[2026-12-08 02:59:39]     → 2561 pitches 
+[2026-12-08 02:59:42]   Pulling pitcher ID: 592773 
+[2026-12-08 02:59:43]     → 1081 pitches 
+[2026-12-08 02:59:46]   Pulling pitcher ID: 668941 
+[2026-12-08 02:59:46]     → 1049 pitches 
+[2026-12-08 02:59:49]   Pulling pitcher ID: 688297 
+[2026-12-08 02:59:50]     → 697 pitches 
+[2026-12-08 02:59:53]   Pulling pitcher ID: 690155 
+[2026-12-08 02:59:53]     → 120 pitches 
+[2026-12-08 02:59:56]   Pulling pitcher ID: 694363 
+[2026-12-08 02:59:56]     → 172 pitches 
+[2026-12-08 02:59:59]   Pulling pitcher ID: 691008 
+[2026-12-08 02:59:59]     → 163 pitches 
+[2026-12-08 03:00:03] Raw data saved: /home/runner/work/cardinals-spin-rate/cardinals-spin-rate/cardinals_data/cardinals_raw_20261208_030002.csv ( 27961 rows ) 
+[2026-12-08 03:00:03] Scrubbing data... 
+[2026-12-08 03:00:03]   Dropped deprecated columns: 5 
+[2026-12-08 03:00:03]   Deduplication removed: 0 rows 
+[2026-12-08 03:00:03]   Auto-balls removed: 68 rows 
+[2026-12-08 03:00:03]   Pitch outs removed: 5 rows 
+[2026-12-08 03:00:03]   Missing core fields removed: 14 rows 
+[2026-12-08 03:00:03]   Spin outliers removed: 1 rows 
+[2026-12-08 03:00:03]   Pitchers in clean data: 27 
+[2026-12-08 03:00:05]   Clean data saved: 27873 pitches → /home/runner/work/cardinals-spin-rate/cardinals-spin-rate/cardinals_data/cardinals_clean_LATEST.csv 
+[2026-12-08 03:00:05] API pull successful. 
+[2026-12-08 03:00:05] Fetching roster status for all pitcher tiers... 
+[2026-12-08 03:00:06] Roster tiers — Active: 23 | IL/Leave: 0 | 40-Man: 0 
+[2026-12-08 03:00:21] ========== Pipeline complete ========== 
